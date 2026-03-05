@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as t,o as c}from"./index-HGzKzvcx.js";const _={__name:"AnalyticsPage",setup(e){return(o,r)=>(c(),t(a,{title:"Analytics",icon:"fas fa-chart-line"}))}};export{_ as default};

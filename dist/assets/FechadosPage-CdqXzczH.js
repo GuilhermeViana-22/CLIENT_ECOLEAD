@@ -1,0 +1,1 @@
+import{_ as c}from"./PlaceholderPage-C3WF6fuO.js";import{j as e,o as a}from"./index-HGzKzvcx.js";const n={__name:"FechadosPage",setup(o){return(r,s)=>(a(),e(c,{title:"Fechados",icon:"fas fa-check-circle"}))}};export{n as default};

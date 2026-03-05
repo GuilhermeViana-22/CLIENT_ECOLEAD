@@ -1,0 +1,1 @@
+import{_ as e}from"./PlaceholderPage-C3WF6fuO.js";import{j as a,o as t}from"./index-HGzKzvcx.js";const _={__name:"DependentesPage",setup(s){return(c,n)=>(t(),a(e,{title:"Dependentes",icon:"fas fa-pause-circle"}))}};export{_ as default};

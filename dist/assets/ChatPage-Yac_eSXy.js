@@ -1,0 +1,1 @@
+import{_ as t}from"./PlaceholderPage-C3WF6fuO.js";import{j as a,o}from"./index-HGzKzvcx.js";const m={__name:"ChatPage",setup(e){return(c,r)=>(o(),a(t,{title:"Chat",icon:"fas fa-comment-dots"}))}};export{m as default};

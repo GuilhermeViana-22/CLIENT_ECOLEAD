@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as t,o as e}from"./index-HGzKzvcx.js";const c={__name:"KanbanPage",setup(n){return(o,s)=>(e(),t(a,{title:"Kanban",icon:"fas fa-tasks"}))}};export{c as default};

@@ -1,0 +1,1 @@
+import{_ as e}from"./PlaceholderPage-C3WF6fuO.js";import{j as c,o as t}from"./index-HGzKzvcx.js";const n={__name:"RecentesPage",setup(a){return(o,s)=>(t(),c(e,{title:"Recentes",icon:"fas fa-clock"}))}};export{n as default};

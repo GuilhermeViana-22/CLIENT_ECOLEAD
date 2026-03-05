@@ -1,0 +1,1 @@
+import{_ as e}from"./PlaceholderPage-C3WF6fuO.js";import{j as o,o as t}from"./index-HGzKzvcx.js";const n={__name:"AntigosPage",setup(a){return(s,c)=>(t(),o(e,{title:"Antigos",icon:"fas fa-user-check"}))}};export{n as default};

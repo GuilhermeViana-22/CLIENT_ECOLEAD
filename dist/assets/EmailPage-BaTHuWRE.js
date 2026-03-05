@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as e,o}from"./index-HGzKzvcx.js";const m={__name:"EmailPage",setup(t){return(r,_)=>(o(),e(a,{title:"Email",icon:"fas fa-envelope"}))}};export{m as default};

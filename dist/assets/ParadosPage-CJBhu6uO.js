@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as o,o as r}from"./index-HGzKzvcx.js";const n={__name:"ParadosPage",setup(e){return(s,t)=>(r(),o(a,{title:"Parados",icon:"fas fa-stop-circle"}))}};export{n as default};

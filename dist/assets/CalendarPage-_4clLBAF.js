@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as e,o as r}from"./index-HGzKzvcx.js";const s={__name:"CalendarPage",setup(t){return(o,c)=>(r(),e(a,{title:"Calendar",icon:"fas fa-calendar-alt"}))}};export{s as default};

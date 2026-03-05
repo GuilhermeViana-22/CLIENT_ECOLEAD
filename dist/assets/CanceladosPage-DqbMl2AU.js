@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as e,o}from"./index-HGzKzvcx.js";const _={__name:"CanceladosPage",setup(c){return(s,t)=>(o(),e(a,{title:"Cancelados",icon:"fas fa-ban"}))}};export{_ as default};

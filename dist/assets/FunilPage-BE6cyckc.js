@@ -1,0 +1,1 @@
+import{_ as a}from"./PlaceholderPage-C3WF6fuO.js";import{j as e,o as t}from"./index-HGzKzvcx.js";const s={__name:"FunilPage",setup(o){return(r,_)=>(t(),e(a,{title:"Funil",icon:"fas fa-filter"}))}};export{s as default};

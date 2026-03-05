@@ -1,0 +1,1 @@
+import{_ as e}from"./PlaceholderPage-C3WF6fuO.js";import{j as t,o}from"./index-HGzKzvcx.js";const s={__name:"AgenteIAPage",setup(a){return(r,_)=>(o(),t(e,{title:"Agente IA",icon:"fas fa-robot"}))}};export{s as default};
